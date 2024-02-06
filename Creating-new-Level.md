@@ -5,8 +5,9 @@
 Open a file: `level.json`
 
 The code of level:
-
-`{
+`
+{
+  "LEVEL_NAME": "Open The Offical Wiki for start creating levels!",
   "GROUND_COLOR": [50, 100, 100],
   "BACKGROUND_COLOR": [50, 50, 50],
   "objects": [
@@ -26,10 +27,12 @@ The code of level:
       "y": 550
     }
   ]
-}`
+}
+`
 
 GROUND_COLOR = Just a Color of Ground
 BACKGROUND_COLOR = Just a Color of Background
+LEVEL NAME = Level Name He show on title!
 
 Objects - the list of levels object
 
